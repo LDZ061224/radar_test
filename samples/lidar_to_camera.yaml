@@ -1,0 +1,93 @@
+#上下为y 左右为x 前后为z  30
+# lidar_to_camera:
+#     x: 200
+#     y: -200
+#     z: -100
+#     loop_times: 50
+lidar_to_camera:
+    x: 200
+    y: -200
+    z: -90
+    loop_times: 50
+# lidar_to_camera:
+#     x: 81.1794
+#     y: 42.1064
+#     z: -15.4161
+#     loop_times: 50
+# lidar_to_camera:
+#     x: 77.7806
+#     y: 17.6831
+#     z: -4.25596
+#     loop_times: 50
+#epnp
+# intrinsic_matrix:
+#   fx: 5985.912878074321
+#   fy: 5987.229824922117
+#   cx: 1570.0
+#   cy: 1200.0
+# distortion:
+#   k1: -0
+#   k2: 0.06
+#   p1: 0.0
+#   p2: 0.0
+#   k3: 0
+
+#p3p
+# intrinsic_matrix:
+#   fx: 2985.912878074321
+#   fy: 2987.229824922117
+#   cx: 1570.0
+#   cy: 1200.0
+# distortion:
+#   k1: -0.8
+#   k2: 0.0
+#   p1: 0.0
+#   p2: 0.0
+#   k3: 0.0
+
+# intrinsic_matrix:
+#   fx: 2985.912878074321
+#   fy: 2987.229824922117
+#   cx: 1560.0
+#   cy: 1024.0
+# distortion:
+#   k1: -0.0812
+#   k2: 0.1953
+#   p1: 0.0
+#   p2: 0.0
+#   k3: -0.0674
+# intrinsic_matrix:
+#   fx: 2963.9
+#   fy: 2962.1
+#   cx: 1522.8
+#   cy: 1065.4
+# distortion:
+#   k1: -0.075
+#   k2: 0.1034
+#   p1: 0.0
+#   p2: 0.0
+#   k3: 0.1
+
+# intrinsic_matrix:
+#   fx: 3100.423
+#   fy: 3102.596
+#   cx: 1522.768
+#   cy: 1058.209
+# distortion:
+#   k1: -0.08
+#   k2: 0.1934
+#   p1: 0.0
+#   p2: 0.0
+#   k3: -0.0597
+
+intrinsic_matrix:
+  fx: 3084.6
+  fy: 3086.9
+  cx: 1522.5
+  cy: 1069.5
+distortion:
+  k1: -0.0812
+  k2: 0.1953
+  p1: 0.0
+  p2: 0.0
+  k3: -0.0674

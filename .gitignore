@@ -1,0 +1,8 @@
+.vscode
+.idea
+.cache
+bin
+build
+lib
+models/*.engine
+test/detect/*.engine

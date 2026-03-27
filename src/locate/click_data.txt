@@ -1,0 +1,4 @@
+Clicked Pixel: (663, 390)
+Depth: 26360.6
+Lidar Coordinates: (26379.9, 2072.91, 2402.49)
+World Coordinates: (2523.53, 7709.98, 1172.48)
