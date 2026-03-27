@@ -6,3 +6,4 @@ build
 lib
 models/*.engine
 test/detect/*.engine
+video/*.avi
